@@ -35,8 +35,9 @@ document.querySelectorAll(".accordion-header").forEach(header => {
 // AOS
 AOS.init({
   duration: 900,
-  once: true,
-  easing: "ease-out-cubic"
+  once: false,
+  easing: "ease-out-cubic",
+  mirror: true
 });
 
 // Particle background
@@ -49,3 +50,4 @@ particlesJS("particles-js", {
     move: { speed: 1.2 }
   }
 });
+
