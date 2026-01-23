@@ -1,4 +1,4 @@
-# moro-ai static website
+# Moro-ai static website
 
 MORO
 
